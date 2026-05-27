@@ -1,0 +1,17 @@
+{
+  "name": "my-plugins",
+  "owner": {
+    "name": "마스터"
+  },
+  "description": "개인용 Claude Code 플러그인 모음",
+  "plugins": [
+    {
+      "name": "opus-advisor-flow",
+      "source": "./plugins/opus-advisor-flow",
+      "description": "Opus 설계 → Sonnet 실행 → 막히면 Opus 자문 → 검토. 커맨드: /oaf-plan, /oaf-advise, /oaf-review",
+      "version": "0.2.0",
+      "category": "workflow",
+      "tags": ["advisor", "opusplan", "planning", "workflow"]
+    }
+  ]
+}

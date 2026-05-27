@@ -1,0 +1,9 @@
+{
+  "name": "opus-advisor-flow",
+  "description": "Opus가 설계하고 Sonnet이 실행하며, 막히는 순간 Opus 자문을 받고, 끝나면 검토하는 단계형 개발 워크플로",
+  "version": "0.2.0",
+  "author": {
+    "name": "마스터"
+  },
+  "keywords": ["advisor", "opusplan", "planning", "workflow"]
+}
